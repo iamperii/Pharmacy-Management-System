@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MedStock | Pharmacy operations</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body>
+<div class="shell">
+<aside><div class="brand"><span class="brandmark">+</span><div>MedStock<small>PHARMACY OPERATIONS</small></div></div><div class="navlabel">WORKSPACE</div><nav id="nav"><button data-page="dashboard" class="active"><span>▦</span> Overview</button><button data-page="medicines"><span>▤</span> Medicines</button><button data-page="batches"><span>▣</span> Stock & batches</button><button data-page="sales"><span>↗</span> Sales</button><button data-page="suppliers"><span>◇</span> Suppliers</button><button data-page="movements"><span>⇄</span> Audit trail</button></nav><div class="navlabel">DEVELOPER</div><a class="navlink" href="/openapi/v1.json" target="_blank" rel="noopener">&lt;/&gt; OpenAPI specification</a><div class="sidebarfoot"><i></i> Local demo workspace<br><small>Inventory management · v1.0</small></div></aside>
+<main><header><div><div class="eyebrow">OPERATIONS / <span id="crumb">OVERVIEW</span></div><h1 id="title">Overview</h1><p id="subtitle">Monitor inventory, expiry risks and sales performance.</p></div><div class="headeractions"><span id="today" class="date"></span><button class="primary" id="quickSale">+ New sale</button></div></header><div id="content" aria-live="polite"></div><footer>MedStock <span>Fictional sample data · AZN · Baku time</span></footer></main>
+</div>
+<dialog id="dialog"><form id="dialogForm"><div class="dialoghead"><div><div class="eyebrow">MEDSTOCK / RECORD</div><h2 id="dialogTitle"></h2></div><button type="button" id="closeDialog" class="iconbtn" aria-label="Close">×</button></div><div id="fields"></div><div id="formError" role="alert" class="error"></div><div class="dialogactions"><button type="button" id="cancelDialog" class="secondary">Cancel</button><button type="submit" class="primary" id="submitDialog">Save</button></div></form></dialog>
+<div id="toast" role="status"></div>
+</body></html>

@@ -1,0 +1,1 @@
+{"version":"2.0.0","tasks":[{"label":"Build Pharmacy API","type":"process","command":"dotnet","args":["build","${workspaceFolder}/src/Pharmacy.Api/Pharmacy.Api.csproj"],"problemMatcher":"$msCompile","group":{"kind":"build","isDefault":true}}]}

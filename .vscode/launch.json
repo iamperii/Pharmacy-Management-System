@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"Pharmacy API","type":"coreclr","request":"launch","preLaunchTask":"Build Pharmacy API","program":"${workspaceFolder}/src/Pharmacy.Api/bin/Debug/net10.0/Pharmacy.Api.dll","cwd":"${workspaceFolder}/src/Pharmacy.Api","env":{"ASPNETCORE_ENVIRONMENT":"Development","ASPNETCORE_URLS":"http://localhost:5080"},"console":"integratedTerminal"}]}

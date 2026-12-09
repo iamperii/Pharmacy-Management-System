@@ -1,0 +1,30 @@
+@base = http://localhost:5080
+
+GET {{base}}/api/reports/dashboard
+
+###
+GET {{base}}/api/medicines?search=paracetamol
+
+###
+GET {{base}}/api/batches
+
+###
+GET {{base}}/api/suppliers
+
+###
+POST {{base}}/api/medicines
+Content-Type: application/json
+
+{"sku":"MED-DEMO","name":"Demo product","category":"First aid","price":7.50,"reorderLevel":10}
+
+###
+POST {{base}}/api/sales
+Content-Type: application/json
+
+{"items":[{"medicineId":1,"quantity":2}]}
+
+###
+GET {{base}}/api/reports/movements
+
+###
+GET {{base}}/openapi/v1.json
